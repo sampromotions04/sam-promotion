@@ -1,149 +1,138 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SAM Promotions | Ideas Beyond Boundaries</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: Arial, sans-serif;
-            background: #f7f9ff;
-            color: #14213d;
-        }
-
-        header {
-            background: #101b3d;
-            color: white;
-            padding: 22px 8%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-        }
-
-        header h2 { color: #55d6ff; }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 10px;
-        }
-
-        .hero {
-            text-align: center;
-            padding: 100px 20px;
-            background: linear-gradient(120deg, #101b3d, #3548a0, #6336a8);
-            color: white;
-        }
-
-        .hero h1 { font-size: 48px; margin-bottom: 20px; }
-        .hero p { font-size: 19px; margin-bottom: 28px; }
-
-        .btn {
-            display: inline-block;
-            background: #55d6ff;
-            color: #101b3d;
-            padding: 14px 28px;
-            border-radius: 30px;
-            text-decoration: none;
-            font-weight: bold;
-        }
-
-        section { padding: 65px 8%; text-align: center; }
-        section h2 { font-size: 32px; margin-bottom: 25px; }
-
-        .services {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 20px;
-        }
-
-        .service {
-            background: white;
-            padding: 30px;
-            border-radius: 15px;
-            box-shadow: 0 5px 20px #00000010;
-        }
-
-        .service h3 { margin-bottom: 12px; color: #3548a0; }
-
-        #contact { background: #eaf0ff; }
-
-        footer {
-            background: #101b3d;
-            color: white;
-            padding: 25px;
-            text-align: center;
-        }
-
-        @media(max-width: 600px) {
-            .hero h1 { font-size: 34px; }
-            header { gap: 15px; }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SAM Promotions | Ideas Beyond Boundaries</title>
+<meta name="description" content="SAM Promotions — creative advertising, AI video promotions and digital marketing. Ideas Beyond Boundaries.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;color:#18213a;background:#fff;line-height:1.6}
+a{text-decoration:none;color:inherit}
+header{position:sticky;top:0;z-index:10;background:#fff;padding:16px 7%;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 15px #101b3512}
+.logo{font-size:25px;font-weight:900;letter-spacing:1px;color:#17254b}
+.logo span{color:#7754ed}
+nav{display:flex;gap:25px;font-size:14px;font-weight:700}
+nav a:hover{color:#7754ed}
+.hero{background:#111b38;text-align:center;color:white}
+.hero img{width:100%;max-height:570px;object-fit:cover;display:block}
+.hero-content{padding:55px 20px 65px;background:linear-gradient(120deg,#17254b,#6041c9)}
+.hero h1{font-size:clamp(35px,6vw,65px);line-height:1.1;margin-bottom:15px}
+.hero p{font-size:18px;color:#e8e8ff;margin-bottom:25px}
+.btn{display:inline-block;background:#fff;color:#4932b1;padding:13px 27px;border-radius:30px;font-weight:800}
+.btn:hover{background:#e9e4ff}
+section{padding:75px 8%}
+.section-title{text-align:center;font-size:34px;margin-bottom:12px;color:#18254b}
+.section-sub{text-align:center;color:#68718a;max-width:650px;margin:0 auto 40px}
+.about{background:#f7f8ff;text-align:center}
+.about-text{max-width:850px;margin:auto;color:#59627a;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.card{padding:28px 23px;background:#fff;border:1px solid #ececf5;border-radius:18px;box-shadow:0 8px 28px #17254b0b}
+.card h3{color:#4932b1;margin-bottom:10px;font-size:19px}
+.card p{color:#68718a;font-size:15px}
+.services{background:#fff}
+.portfolio{background:#f7f8ff}
+.sample{border-radius:18px;overflow:hidden;background:white;box-shadow:0 8px 25px #17254b12}
+.sample img{width:100%;height:190px;object-fit:cover;display:block}
+.sample div{padding:20px}
+.sample h3{color:#4932b1;margin-bottom:5px}
+.sample p{font-size:14px;color:#68718a}
+.vision{background:linear-gradient(120deg,#18254b,#704de0);color:white;text-align:center}
+.vision h2{font-size:36px;margin-bottom:12px}
+.vision p{max-width:700px;margin:auto;color:#e8e5ff}
+.contact{text-align:center}
+.contact p{color:#68718a;margin:10px 0}
+.contact a.email{color:#6041c9;font-weight:bold}
+footer{background:#121b35;color:#d9def2;text-align:center;padding:27px 15px;font-size:14px}
+footer strong{color:white}
+@media(max-width:650px){
+header{padding:14px 5%;flex-direction:column;gap:12px}
+nav{gap:14px;flex-wrap:wrap;justify-content:center;font-size:12px}
+section{padding:55px 6%}
+}
+</style>
 </head>
 <body>
 
 <header>
-    <h2>SAM PROMOTIONS</h2>
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#contact">Contact</a>
-    </nav>
+<div class="logo">SAM <span>PROMOTIONS</span></div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#portfolio">Our Work</a>
+<a href="#contact">Contact</a>
+</nav>
 </header>
 
+<main>
 <div class="hero" id="home">
-    <h1>Ideas Beyond Boundaries.</h1>
-    <p>Creative Promotions. Digital Innovation. Business Growth.</p>
-    <a href="#services" class="btn">Explore Our Services</a>
+<img src="./Smarter%20Marketing,%20Bigger%20Growth.png" alt="SAM Promotions banner">
+<div class="hero-content">
+<h1>Ideas Beyond Boundaries.</h1>
+<p>Creative Ideas. Powerful Promotions. Bigger Growth.</p>
+<a class="btn" href="#contact">Let's Connect</a>
+</div>
 </div>
 
-<section id="about">
-    <h2>About SAM Promotions</h2>
-    <p>We are building a creative digital promotions agency focused on helping businesses present their brands through engaging visual content and digital solutions.</p>
+<section class="about" id="about">
+<h2 class="section-title">About SAM Promotions</h2>
+<p class="section-sub">We turn creative ideas into meaningful digital experiences.</p>
+<p class="about-text">SAM Promotions is a growing creative marketing initiative focused on helping businesses present their brands through engaging promotional content and digital solutions. Our aim is to combine creativity, technology and fresh ideas to help brands reach more people.</p>
 </section>
 
-<section id="services">
-    <h2>Our Services</h2>
-    <div class="services">
-        <div class="service">
-            <h3>AI Video Advertising</h3>
-            <p>Creative promotional videos for businesses and brands.</p>
-        </div>
-        <div class="service">
-            <h3>Real Estate Promotions</h3>
-            <p>Visual promotional content for properties and projects.</p>
-        </div>
-        <div class="service">
-            <h3>Website Development</h3>
-            <p>Modern websites for businesses and growing brands.</p>
-        </div>
-        <div class="service">
-            <h3>Digital Marketing</h3>
-            <p>Digital content and promotional solutions for businesses.</p>
-        </div>
-    </div>
+<section class="services" id="services">
+<h2 class="section-title">What We Do</h2>
+<p class="section-sub">Creative services designed to help businesses build their presence.</p>
+<div class="grid">
+<div class="card"><h3>AI Video Advertising</h3><p>Engaging promotional video concepts designed to capture attention.</p></div>
+<div class="card"><h3>Hotel Promotions</h3><p>Creative promotional content for hotels, restaurants and hospitality brands.</p></div>
+<div class="card"><h3>Real Estate Marketing</h3><p>Visual marketing concepts to showcase properties and developments.</p></div>
+<div class="card"><h3>Website Development</h3><p>Simple, modern website experiences for businesses and brands.</p></div>
+<div class="card"><h3>Digital Marketing</h3><p>Creative digital content ideas to strengthen online presence.</p></div>
+<div class="card"><h3>Brand Promotions</h3><p>Fresh promotional concepts that communicate what makes a brand special.</p></div>
+</div>
 </section>
 
-<section id="contact">
-    <h2>Let's Work Together</h2>
-    <p>Email: sampromotion04@gmail.com</p>
-    <p>Instagram: @sam_promotion04</p>
-    <br>
-    <a class="btn" href="mailto:sampromotion04@gmail.com">Contact SAM Promotions</a>
+<section class="portfolio" id="portfolio">
+<h2 class="section-title">Our Creative Focus</h2>
+<p class="section-sub">A look at the industries and concepts we aim to create for.</p>
+<div class="grid">
+<div class="sample">
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=700" alt="Restaurant interior">
+<div><h3>Hospitality Promotions</h3><p>Creative ideas for restaurants, cafes and hotels.</p></div>
+</div>
+<div class="sample">
+<img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=700" alt="Modern property">
+<div><h3>Real Estate Campaigns</h3><p>Visual storytelling for properties and spaces.</p></div>
+</div>
+<div class="sample">
+<img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=700" alt="Modern workspace">
+<div><h3>Business Branding</h3><p>Fresh creative directions for business identities.</p></div>
+</div>
+</div>
 </section>
+
+<section class="vision">
+<h2>Our Vision</h2>
+<p>To build a creative promotion brand that helps businesses communicate better, connect with audiences and grow through powerful ideas and digital innovation.</p>
+</section>
+
+<section class="contact" id="contact">
+<h2 class="section-title">Let's Work Together</h2>
+<p>Have a business that needs a creative promotion?</p>
+<p>Email us and let's start a conversation.</p>
+<p><a class="email" href="mailto:sampromotion04@gmail.com">sampromotion04@gmail.com</a></p>
+<a class="btn" href="mailto:sampromotion04@gmail.com">Contact SAM Promotions</a>
+</section>
+</main>
 
 <footer>
-    <p>© 2026 SAM Promotions. All rights reserved.</p>
-    <p>IDEAS BEYOND BOUNDARIES.</p>
+<strong>SAM PROMOTIONS</strong>
+<p>IDEAS BEYOND BOUNDARIES.</p>
+<p>© 2026 SAM Promotions. All rights reserved.</p>
 </footer>
 
 </body>
